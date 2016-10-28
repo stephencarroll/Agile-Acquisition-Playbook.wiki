@@ -1,7 +1,10 @@
-As acquisition professionals
+We believe that…
 
-We want to develop an acquisition playbook
+* pre-award acquisition functions completed more efficient and smarter
 
-So that all pre-award acquisition functions can be completed more efficiently than traditional methods
+will result in **better requirements**, **buying**, **customer service**, and **trust** for the entire acquisition team.
 
-We will know this to be true when 75% of the majority of the DITAP Cohort 2 confirms value in the handbook
+We will know we are on the right path when **75% of the DITAP cohort 2 accepts our agile acquisition playbook**.
+
+
+
